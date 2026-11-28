@@ -321,3 +321,7 @@ node --no-warnings scripts/ui-test-wholesale.js  # search → calculator → car
 ## Portfolio screenshots
 
 Screenshots generated from the locally running application are stored under `docs/screenshots/` after the visual QA workflow.
+
+## License
+
+Copyright (c) 2026 Osman Jalloh / LAVAALL. All rights reserved.
